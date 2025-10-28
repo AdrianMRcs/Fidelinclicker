@@ -1,0 +1,7 @@
+<resources>
+    <!-- Hereda de Material3 DayNight y desactiva la ActionBar -->
+    <style name="Theme.FidelinElHamster" parent="Theme.Material3.DayNight">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>
